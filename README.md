@@ -6,6 +6,10 @@ Session 15: rebuild the school clinic design (t1) using the Bootstrap 6 grid.
 
 The same school clinic page as Session 13, rebuilt on Bootstrap: rows and columns replace the hand-written flex layout, cards come from the Bootstrap component set, and the page keeps its responsive behaviour down to phone width.
 
+## Screenshot
+
+![Session 15 page](screenshot.jpg)
+
 ## Tech used
 
 HTML5, Bootstrap 6.0.0-alpha.2 (local CSS and JS bundle), custom CSS, local fonts and images.
